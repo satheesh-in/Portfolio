@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>K.Satheeshwaran | Portfolio</title>
+    <!-- link Style.css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- font's-->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <div class="logo">Satheesh</div>
+        <!--responsive hamburger setup for menus -->
+        <input type="checkbox" id="menu-toggle" aria-label="Toggle menu" />
+        <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <!-- navbar menus -->
+        <nav class="nav-menu">
+          <a href="#home">Home</a>
+          <a href="#about">How I Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Hire Me</a>
+        </nav>
+
+        <!-- Theme dark/whit Toggle button -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          🌙
+        </button>
+      </div>
+    </header>
+    <!-- HERO -->
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="hero-name">Satheesh</span></h1>
+          <!-- typing text -->
+          <h2 class="hero-role">
+            <span id="typing-text"></span>
+            <span class="cursor">|</span>
+          </h2>
+
+          <p class="hero-desc">
+            I build reliable, user-friendly web applications and focus on
+            writing clean JavaScript, scalable CSS, and understandable code.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="image-ring">
+            <img src="images/profile.png" alt="Profile photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about reveal">
+      <div class="about-container">
+        <!-- LEFT CONTENT -->
+        <div class="about-text">
+          <h2 class="section-title">How <span>I Work</span></h2>
+
+          <p class="about-intro">
+            When I start a project, I focus on understanding the real problem,
+            breaking it into small parts, and building a simple solution first.
+            I then improve performance, UI, and code quality step by step.
+          </p>
+
+          <div class="about-tags">
+            <span>Clean HTML Structure</span>
+            <span>JavaScript Logic</span>
+            <span>Responsive Layouts</span>
+            <span>Problem-Solving Mindset</span>
+          </div>
+        </div>
+
+        <!-- right side card section -->
+        <div class="about-card">
+          <div class="card-header">
+            <h3>K. Satheeshwaran</h3>
+            <p>Full Stack Developer</p>
+          </div>
+
+          <ul class="card-info">
+            <li><strong>Location:</strong> India</li>
+            <li><strong>Experience:</strong> Hands-on project based</li>
+            <li><strong>Focus:</strong> Web Development</li>
+          </ul>
+
+          <div class="card-stats">
+            <div class="stat">
+              <h4 class="counter" data-target="8">0</h4>
+              <p>Projects</p>
+            </div>
+            <div class="stat">
+              <h4 class="counter" data-target="6">0</h4>
+              <p>Months</p>
+            </div>
+            <div class="stat">
+              <h4 class="counter" data-target="100">0</h4>
+              <p>Growth Mindset</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills reveal">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">
+        Skills I’ve proven by building real projects — not just learned in
+        theory
+      </p>
+
+      <div class="skills-grid">
+        <!-- HTML -->
+        <div class="skill-card">
+          <span class="skill-name">🌐 HTML</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Semantic structure for accessibility</li>
+            <li>Reusable layouts for scalability</li>
+            <li>SEO-friendly markup</li>
+          </ul>
+          <p class="skill-proof-result">
+            ✔ Clean, readable structure across all projects
+          </p>
+        </div>
+
+        <!-- CSS -->
+        <div class="skill-card">
+          <span class="skill-name">🎨 CSS</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Responsive layouts using Grid & Flexbox</li>
+            <li>Glassmorphism and modern UI effects</li>
+            <li>Smooth animations & transitions</li>
+          </ul>
+          <p class="skill-proof-result">
+            ✔ Mobile-first, visually polished interfaces
+          </p>
+        </div>
+
+        <!-- Responsive Design -->
+        <div class="skill-card">
+          <span class="skill-name">📱 Responsive Design</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Mobile-first layouts</li>
+            <li>Cross-device testing</li>
+            <li>Adaptive typography & spacing</li>
+          </ul>
+          <p class="skill-proof-result">
+            ✔ Consistent experience across devices
+          </p>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="skill-card">
+          <span class="skill-name">⚡ JavaScript</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>DOM manipulation & event handling</li>
+            <li>Form validation and user feedback</li>
+            <li>LocalStorage for persistent state</li>
+          </ul>
+          <p class="skill-proof-result">
+            ✔ Built interactive & dynamic web apps
+          </p>
+        </div>
+
+        <!-- Bootstrap -->
+        <div class="skill-card">
+          <span class="skill-name">🧩 Bootstrap</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Rapid UI development</li>
+            <li>Grid-based responsive layouts</li>
+            <li>Prebuilt components customization</li>
+          </ul>
+          <p class="skill-proof-result">
+            ✔ Faster development with clean layouts
+          </p>
+        </div>
+
+        <!-- Tailwind CSS -->
+        <div class="skill-card">
+          <span class="skill-name">💨 Tailwind CSS</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Utility-first styling</li>
+            <li>Custom responsive components</li>
+            <li>Consistent design systems</li>
+          </ul>
+          <p class="skill-proof-result">✔ Highly customizable modern UIs</p>
+        </div>
+
+        <!-- React.js -->
+        <div class="skill-card">
+          <span class="skill-name">⚛️ React.js</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Component-based architecture</li>
+            <li>State & props management</li>
+            <li>Reusable UI components</li>
+          </ul>
+          <p class="skill-proof-result">✔ Scalable single-page applications</p>
+        </div>
+
+        <!-- Python -->
+        <div class="skill-card">
+          <span class="skill-name">🐍 Python</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Backend logic & scripting</li>
+            <li>Data handling & APIs</li>
+            <li>Clean and readable code</li>
+          </ul>
+          <p class="skill-proof-result">✔ Reliable backend functionality</p>
+        </div>
+
+        <!-- Django -->
+        <div class="skill-card">
+          <span class="skill-name">🌿 Django</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>MVC architecture</li>
+            <li>Authentication & security</li>
+            <li>RESTful backend systems</li>
+          </ul>
+          <p class="skill-proof-result">✔ Full-stack web applications</p>
+        </div>
+
+        <!-- MySQL -->
+        <div class="skill-card">
+          <span class="skill-name">🗄️ MySQL</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Relational database design</li>
+            <li>Optimized SQL queries</li>
+            <li>Data integrity management</li>
+          </ul>
+          <p class="skill-proof-result">
+            ✔ Structured and efficient data storage
+          </p>
+        </div>
+
+        <!-- MongoDB -->
+        <div class="skill-card">
+          <span class="skill-name">🍃 MongoDB</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>NoSQL document-based database</li>
+            <li>Schema design with Mongoose</li>
+            <li>CRUD operations with REST APIs</li>
+          </ul>
+          <p class="skill-proof-result">✔ Flexible and scalable data storage</p>
+        </div>
+
+        <!-- Git & GitHub -->
+        <div class="skill-card">
+          <span class="skill-name">🔧 Git & GitHub</span>
+          <p class="skill-proof-title">How I use it</p>
+          <ul class="skill-proof">
+            <li>Version control</li>
+            <li>Branching & merging</li>
+            <li>Project collaboration</li>
+          </ul>
+          <p class="skill-proof-result">✔ Clean workflow & project history</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects reveal">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">
+        Real-world problems I solved using clean frontend logic
+      </p>
+
+      <div class="project-grid">
+        <!-- PROJECT 1 -->
+        <div class="project-card reveal">
+          <h3 class="project-title">Student Management System</h3>
+
+          <p class="project-short">
+            A CRUD-based web application focused on data handling, validation,
+            and clean JavaScript logic.
+          </p>
+
+          <button class="project-toggle">View Case Study</button>
+
+          <div class="project-details" hidden>
+            <p>
+              <strong>🧩 Problem</strong><br />
+              Managing student records manually caused errors, duplication, and
+              difficulty in updates.
+            </p>
+
+            <p>
+              <strong>💡 Solution</strong><br />
+              Built a browser-based CRUD system that allows users to add, edit,
+              delete, and store student data reliably.
+            </p>
+
+            <p>
+              <strong>⚙️ Key Decisions</strong>
+            </p>
+            <ul>
+              <li>Used vanilla JavaScript to strengthen core fundamentals</li>
+              <li>Separated UI rendering from data logic</li>
+              <li>Implemented reusable form validation functions</li>
+            </ul>
+
+            <p>
+              <strong>📈 What I Learned</strong><br />
+              Improved DOM manipulation, state handling, and writing
+              maintainable JavaScript code.
+            </p>
+
+            <p>
+              <strong>🛠 Tech Stack</strong><br />
+              HTML, CSS, Vanilla JavaScript
+            </p>
+          </div>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card reveal">
+          <h3 class="project-title">Responsive Portfolio Website</h3>
+
+          <p class="project-short">
+            A modern personal portfolio built to present projects clearly and
+            professionally.
+          </p>
+
+          <button class="project-toggle">View Case Study</button>
+
+          <div class="project-details" hidden>
+            <p>
+              <strong>🧩 Problem</strong><br />
+              Needed a professional platform to showcase skills and projects to
+              recruiters.
+            </p>
+
+            <p>
+              <strong>💡 Solution</strong><br />
+              Designed and developed a responsive portfolio with animations,
+              dark / light theme support, and smooth interactions.
+            </p>
+
+            <p>
+              <strong>⚙️ Key Decisions</strong>
+            </p>
+            <ul>
+              <li>Used CSS Grid & Flexbox for responsive layouts</li>
+              <li>Implemented theme persistence using localStorage</li>
+              <li>Added scroll-based animations for better UX</li>
+            </ul>
+
+            <p>
+              <strong>📈 What I Learned</strong><br />
+              UI structuring, theme state management, and improving user
+              experience.
+            </p>
+
+            <p>
+              <strong>🛠 Tech Stack</strong><br />
+              HTML, CSS, JavaScript
+            </p>
+          </div>
+        </div>
+        <!-- PROJECT 3 -->
+        <div class="project-card reveal">
+          <h3 class="project-title">E-Commerce Website</h3>
+
+          <p class="project-short">
+            A fully responsive online store focused on clean UI and smooth
+            shopping experience.
+          </p>
+
+          <button class="project-toggle">View Case Study</button>
+
+          <div class="project-details" hidden>
+            <p>
+              <strong>🧩 Problem</strong><br />
+              Needed a scalable platform to display products and manage user
+              actions.
+            </p>
+
+            <p>
+              <strong>💡 Solution</strong><br />
+              Built a responsive e-commerce layout with cart functionality and
+              dynamic product rendering.
+            </p>
+
+            <p><strong>⚙️ Key Decisions</strong></p>
+            <ul>
+              <li>Component-based UI structure</li>
+              <li>Client-side cart state management</li>
+              <li>Mobile-first shopping flow</li>
+            </ul>
+
+            <p>
+              <strong>📈 What I Learned</strong><br />
+              UX optimization for conversions and handling dynamic data.
+            </p>
+
+            <p>
+              <strong>🛠 Tech Stack</strong><br />
+              HTML, CSS, JavaScript
+            </p>
+          </div>
+        </div>
+        <!-- PROJECT 4 -->
+        <div class="project-card reveal">
+          <h3 class="project-title">Gaming Website</h3>
+
+          <p class="project-short">
+            A visually engaging gaming website showcasing games, news, and
+            interactive sections.
+          </p>
+
+          <button class="project-toggle">View Case Study</button>
+
+          <div class="project-details" hidden>
+            <p>
+              <strong>🧩 Problem</strong><br />
+              Required an immersive design to attract gamers while maintaining
+              performance.
+            </p>
+
+            <p>
+              <strong>💡 Solution</strong><br />
+              Designed a dark-themed, animated interface with smooth transitions
+              and responsive layouts.
+            </p>
+
+            <p><strong>⚙️ Key Decisions</strong></p>
+            <ul>
+              <li>Dark UI for visual immersion</li>
+              <li>CSS animations for interactions</li>
+              <li>Optimized layout for performance</li>
+            </ul>
+
+            <p>
+              <strong>📈 What I Learned</strong><br />
+              Balancing aesthetics with usability and performance.
+            </p>
+
+            <p>
+              <strong>🛠 Tech Stack</strong><br />
+              HTML, CSS, JavaScript
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Project Case Study Overlay -->
+    <div id="project-overlay">
+      <div class="overlay-content">
+        <button id="overlay-close">✖</button>
+        <div id="overlay-body"></div>
+      </div>
+    </div>
+
+    <!-- HIRE ME SECTION -->
+    <section id="hire-me" class="hire-me reveal">
+      <h2 class="section-title">Why Hire Me</h2>
+      <p class="section-subtitle">
+        I focus on solving problems, writing clean code, and improving every day
+      </p>
+
+      <div class="hire-grid">
+        <div class="hire-card">
+          <span class="hire-icon">🚀</span>
+          <h3>Fast Learner</h3>
+          <p>
+            I pick up new concepts quickly by building real projects instead of
+            relying on theory alone.
+          </p>
+        </div>
+
+        <div class="hire-card">
+          <span class="hire-icon">🧠</span>
+          <h3>Problem Solver</h3>
+          <p>
+            I break problems into small steps and focus on clean, maintainable
+            solutions.
+          </p>
+        </div>
+
+        <div class="hire-card">
+          <span class="hire-icon">🧹</span>
+          <h3>Clean Code</h3>
+          <p>
+            I write readable, structured code that others can understand and
+            improve.
+          </p>
+        </div>
+
+        <div class="hire-card">
+          <span class="hire-icon">🤝</span>
+          <h3>Team-Ready</h3>
+          <p>
+            I communicate clearly, accept feedback positively, and enjoy
+            improving with a team.
+          </p>
+        </div>
+      </div>
+
+      <p class="hire-closing">
+        I may be early in my career, but I bring strong fundamentals,
+        discipline, and a mindset focused on growth.
+      </p>
+    </section>
+    <!-- Contact section -->
+    <section id="contact" class="contact reveal">
+      <h2 class="section-title">Let’s <span>Work Together</span></h2>
+      <p class="section-subtitle">
+        Looking for a junior developer who understands fundamentals and writes
+        clean code? I’d love to connect.
+      </p>
+
+      <div class="contact-card">
+        <form id="contactForm" class="contact-form">
+          <div class="input-group">
+            <input type="text" id="name" required placeholder=" " />
+            <label for="name">Full Name</label>
+            <span class="error"></span>
+          </div>
+
+          <div class="input-group">
+            <input type="email" id="email" required placeholder=" " />
+            <label for="email">Email Address</label>
+            <span class="error"></span>
+          </div>
+
+          <div class="input-group">
+            <textarea id="message" rows="5" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+            <span class="error"></span>
+          </div>
+
+          <button type="submit" class="btn-primary">Contact Me</button>
+          <p id="formStatus"></p>
+        </form>
+
+        <p class="contact-note">I usually respond within 24–48 hours.</p>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="footer-glass">
+        <div class="footer-brand">
+          <h3>K. Satheeshwaran</h3>
+          <p>Building modern, high-performance web experiences</p>
+        </div>
+
+        <div class="footer-socials">
+          <a
+            href="https://linkedin.com/in/yourprofile"
+            target="_blank"
+            class="tooltip"
+            data-tooltip="LinkedIn"
+          >
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+          <a
+            href="https://github.com/yourusername"
+            target="_blank"
+            class="tooltip"
+            data-tooltip="GitHub"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+
+          <a
+            href="mailto:yourmail@gmail.com"
+            class="tooltip"
+            data-tooltip="Email"
+          >
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 K. Satheeshwaran • Built with HTML, CSS & JavaScript</p>
+        </div>
+      </div>
+    </footer>
+    <button id="scrollTopBtn" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <script src="JS/main.js"></script>
+    <script src="JS/them.js"></script>
+  </body>
+</html>
