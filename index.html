@@ -309,9 +309,8 @@
             and clean JavaScript logic.
           </p>
 
-          <button class="project-toggle">View Case Study</button>
-
-          <div class="project-details" hidden>
+          <!-- hidden source for overlay -->
+          <div class="project-details">
             <p>
               <strong>🧩 Problem</strong><br />
               Managing student records manually caused errors, duplication, and
@@ -324,24 +323,21 @@
               delete, and store student data reliably.
             </p>
 
-            <p>
-              <strong>⚙️ Key Decisions</strong>
-            </p>
+            <p><strong>⚙️ Key Decisions</strong></p>
             <ul>
-              <li>Used vanilla JavaScript to strengthen core fundamentals</li>
-              <li>Separated UI rendering from data logic</li>
-              <li>Implemented reusable form validation functions</li>
+              <li>Used vanilla JavaScript</li>
+              <li>Separated UI & logic</li>
+              <li>Reusable validation</li>
             </ul>
 
             <p>
               <strong>📈 What I Learned</strong><br />
-              Improved DOM manipulation, state handling, and writing
-              maintainable JavaScript code.
+              DOM manipulation & state handling
             </p>
 
             <p>
               <strong>🛠 Tech Stack</strong><br />
-              HTML, CSS, Vanilla JavaScript
+              HTML, CSS, JavaScript
             </p>
           </div>
         </div>
@@ -351,39 +347,25 @@
           <h3 class="project-title">Responsive Portfolio Website</h3>
 
           <p class="project-short">
-            A modern personal portfolio built to present projects clearly and
-            professionally.
+            A modern personal portfolio built to present projects clearly.
           </p>
 
-          <button class="project-toggle">View Case Study</button>
-
-          <div class="project-details" hidden>
+          <div class="project-details">
             <p>
               <strong>🧩 Problem</strong><br />
-              Needed a professional platform to showcase skills and projects to
-              recruiters.
+              Needed a professional showcase for recruiters.
             </p>
 
             <p>
               <strong>💡 Solution</strong><br />
-              Designed and developed a responsive portfolio with animations,
-              dark / light theme support, and smooth interactions.
+              Built a responsive portfolio with animations and themes.
             </p>
 
-            <p>
-              <strong>⚙️ Key Decisions</strong>
-            </p>
             <ul>
-              <li>Used CSS Grid & Flexbox for responsive layouts</li>
-              <li>Implemented theme persistence using localStorage</li>
-              <li>Added scroll-based animations for better UX</li>
+              <li>CSS Grid & Flexbox</li>
+              <li>Theme persistence</li>
+              <li>Scroll animations</li>
             </ul>
-
-            <p>
-              <strong>📈 What I Learned</strong><br />
-              UI structuring, theme state management, and improving user
-              experience.
-            </p>
 
             <p>
               <strong>🛠 Tech Stack</strong><br />
@@ -391,96 +373,67 @@
             </p>
           </div>
         </div>
+
         <!-- PROJECT 3 -->
         <div class="project-card reveal">
           <h3 class="project-title">E-Commerce Website</h3>
 
-          <p class="project-short">
-            A fully responsive online store focused on clean UI and smooth
-            shopping experience.
-          </p>
+          <p class="project-short">A responsive online store with clean UI.</p>
 
-          <button class="project-toggle">View Case Study</button>
-
-          <div class="project-details" hidden>
+          <div class="project-details">
             <p>
               <strong>🧩 Problem</strong><br />
-              Needed a scalable platform to display products and manage user
-              actions.
+              Needed scalable product handling.
             </p>
 
             <p>
               <strong>💡 Solution</strong><br />
-              Built a responsive e-commerce layout with cart functionality and
-              dynamic product rendering.
+              Dynamic product rendering with cart logic.
             </p>
 
-            <p><strong>⚙️ Key Decisions</strong></p>
             <ul>
-              <li>Component-based UI structure</li>
-              <li>Client-side cart state management</li>
-              <li>Mobile-first shopping flow</li>
+              <li>Component-based UI</li>
+              <li>Client-side cart</li>
+              <li>Mobile-first design</li>
             </ul>
-
-            <p>
-              <strong>📈 What I Learned</strong><br />
-              UX optimization for conversions and handling dynamic data.
-            </p>
-
-            <p>
-              <strong>🛠 Tech Stack</strong><br />
-              HTML, CSS, JavaScript
-            </p>
           </div>
         </div>
+
         <!-- PROJECT 4 -->
         <div class="project-card reveal">
           <h3 class="project-title">Gaming Website</h3>
 
-          <p class="project-short">
-            A visually engaging gaming website showcasing games, news, and
-            interactive sections.
-          </p>
+          <p class="project-short">Visually engaging gaming platform.</p>
 
-          <button class="project-toggle">View Case Study</button>
-
-          <div class="project-details" hidden>
+          <div class="project-details">
             <p>
               <strong>🧩 Problem</strong><br />
-              Required an immersive design to attract gamers while maintaining
-              performance.
+              Immersive UI without performance loss.
             </p>
 
             <p>
               <strong>💡 Solution</strong><br />
-              Designed a dark-themed, animated interface with smooth transitions
-              and responsive layouts.
+              Dark-themed animated interface.
             </p>
 
-            <p><strong>⚙️ Key Decisions</strong></p>
             <ul>
-              <li>Dark UI for visual immersion</li>
-              <li>CSS animations for interactions</li>
-              <li>Optimized layout for performance</li>
+              <li>Dark UI</li>
+              <li>CSS animations</li>
+              <li>Optimized layout</li>
             </ul>
-
-            <p>
-              <strong>📈 What I Learned</strong><br />
-              Balancing aesthetics with usability and performance.
-            </p>
-
-            <p>
-              <strong>🛠 Tech Stack</strong><br />
-              HTML, CSS, JavaScript
-            </p>
           </div>
         </div>
       </div>
     </section>
-    <!-- Project Case Study Overlay -->
-    <div id="project-overlay">
-      <div class="overlay-content">
-        <button id="overlay-close">✖</button>
+    <!-- Overlay for project -->
+    <div
+      id="project-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <div class="overlay-content" role="document">
+        <button id="overlay-close" aria-label="Close project details">✖</button>
         <div id="overlay-body"></div>
       </div>
     </div>

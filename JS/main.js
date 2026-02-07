@@ -103,16 +103,39 @@ document.addEventListener("DOMContentLoaded", () => {
     .forEach((el) => observer.observe(el));
 
   //  PROJECT CASE STUDY TOGGLE
+  const overlay = document.getElementById("project-overlay");
+  const overlayBody = document.getElementById("overlay-body");
+  const closeBtn = document.getElementById("overlay-close");
 
-  document.querySelectorAll(".project-toggle").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const details = btn.nextElementSibling;
-      details.classList.toggle("open");
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      const title = card.querySelector(".project-title").textContent;
+      const details = card.querySelector(".project-details").innerHTML;
 
-      btn.textContent = details.classList.contains("open")
-        ? "Hide Case Study"
-        : "View Case Study";
+      overlayBody.innerHTML = `<h3>${title}</h3>${details}`;
+
+      overlay.classList.add("open");
+      overlay.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+
+      closeBtn.focus();
     });
+  });
+
+  function closeOverlay() {
+    overlay.classList.remove("open");
+    overlay.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  closeBtn.addEventListener("click", closeOverlay);
+
+  overlay.addEventListener("click", (e) => {
+    if (e.target === overlay) closeOverlay();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeOverlay();
   });
 
   //  CONTACT FORM VALIDATION
